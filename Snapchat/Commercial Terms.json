@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-11-29T01:19:00.111Z",
+    "date": "2026-11-29T13:18:47.266Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         "fetch": "https://www.snap.com/terms/snap-audience-match?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "06ca391faba7ceba1925be3513410e987112ec38"
+        "snapshotId": "77994ea16838735e3da33b72b28fc40abd71532e"
       },
       {
         "id": "terms-cst",
@@ -30,7 +30,7 @@
         "fetch": "https://www.snap.com/terms/catalog?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "e9d53a54f451b4fc65583de154f5b29accc2166e"
+        "snapshotId": "9457c2eca326eb9bc771feab0c640301b94b9c34"
       },
       {
         "id": "terms-self-serve-advertising",
@@ -58,11 +58,12 @@
         "fetch": "https://www.snap.com/terms/payment?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "ed54718577efe9a5e16fe1972702ce89a5b8ad48"
+        "snapshotId": "95fc6b27528b0c00f1baed1deae798cae865c196"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion?lang=en-US'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion?lang=en-US'",
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment?lang=en-US'"
     ]
   }
 }
