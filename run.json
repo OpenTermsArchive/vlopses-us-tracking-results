@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-02T00:30:04.609Z",
-    "endDate": null,
+    "endDate": "2026-12-02T01:34:53.981Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "2204b4c11e7751fb78e3eeec8192ece8e2033c03",
@@ -14,17 +14,44 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 178,
+    "failed": 15
   },
   "coverage": {
-    "processed": 0,
+    "processed": 193,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "newFailures": [
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Commercial Terms"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Data Processor Agreement"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Pinterest",
+        "termsType": "Brand Guidelines"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Commercial Terms"
+      }
+    ]
   },
   "transientErrors": 0
 }
