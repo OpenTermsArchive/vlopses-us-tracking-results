@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-09-30T01:18:18.791Z",
+    "date": "2026-12-02T01:16:56.296Z",
     "serviceName": "Pinterest",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2bf8abd4b3b6b17d27102bd4ae4c1662c6b167a1"
+        "snapshotId": "b917fd7e27ecc4022e580945e44bb01612592864"
       },
       {
         "id": "en-trademark",
@@ -22,11 +22,8 @@
         "select": "main",
         "remove": "aside",
         "mimeType": "text/html",
-        "snapshotId": "c494adaa98ce8868b8ac7011206f7976ea899e1b"
+        "snapshotId": "5f572f36482dd2628f90793c7d0c0d5cf534085b"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"[data-test-id=\\\"content\\\"]\"]\" matches an empty content in the web page at 'https://business.pinterest.com/en/brand-guidelines'"
     ]
   }
 }
