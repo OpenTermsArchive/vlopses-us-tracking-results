@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-925edf03-8d37-4eb0-a930-f54c6d764a3a",
+  "runId": "ota-run-715f12fa-f953-422e-b029-931a8bf7eaac",
   "collectionId": "vlopses-us",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-02T00:30:04.609Z",
-    "endDate": "2026-12-02T01:34:53.981Z",
+    "startDate": "2026-12-02T12:30:04.708Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "2204b4c11e7751fb78e3eeec8192ece8e2033c03",
@@ -14,44 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 178,
-    "failed": 15
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 193,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Commercial Terms"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Data Processor Agreement"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Pinterest",
-        "termsType": "Brand Guidelines"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
