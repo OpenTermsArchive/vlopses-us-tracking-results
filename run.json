@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-03T00:30:04.531Z",
-    "endDate": null,
+    "endDate": "2026-12-03T01:34:50.389Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "2204b4c11e7751fb78e3eeec8192ece8e2033c03",
@@ -14,16 +14,54 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 182,
+    "failed": 11
   },
   "coverage": {
-    "processed": 0,
+    "processed": 193,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
-    "recoveries": [],
+    "newFailures": [
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Data Processor Agreement"
+      }
+    ],
+    "recoveries": [
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Law Enforcement Guidelines"
+      },
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Commercial Terms"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Copyright Claims Policy"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Commercial Terms"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Community Guidelines"
+      },
+      {
+        "serviceId": "YouTube",
+        "termsType": "Data Processor Agreement"
+      }
+    ],
     "reasonChanges": []
   },
   "transientErrors": 0
