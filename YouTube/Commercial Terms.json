@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-02T01:34:14.052Z",
+    "date": "2026-12-03T01:34:19.149Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -10,12 +10,9 @@
         "select": [
           "#main-content"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "afd7491775e88ca4ee25dc15271797ae79ebecd7"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Network system error HPE_HEADER_OVERFLOW occurred when trying to fetch 'https://www.youtube.com/t/terms_paidservice'"
     ]
   }
 }
