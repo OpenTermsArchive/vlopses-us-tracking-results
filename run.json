@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-715f12fa-f953-422e-b029-931a8bf7eaac",
+  "runId": "ota-run-461f1171-d6e1-468a-a50b-eff85f9702a4",
   "collectionId": "vlopses-us",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-02T12:30:04.708Z",
-    "endDate": "2026-12-02T13:35:20.626Z",
+    "startDate": "2026-12-03T00:30:04.531Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "2204b4c11e7751fb78e3eeec8192ece8e2033c03",
@@ -14,28 +14,15 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 175,
-    "failed": 18
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 193,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Law Enforcement Guidelines"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Community Guidelines"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
