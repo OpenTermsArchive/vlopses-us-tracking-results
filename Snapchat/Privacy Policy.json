@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-04T01:19:18.696Z",
+    "date": "2026-12-04T13:18:26.380Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -26,7 +26,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b5b7770012ea5446746766dfd5c5f417120072c5"
+        "snapshotId": "b274feaa8f3ac021ce140f95248711c59829c187"
       },
       {
         "id": "privacy-privacy-policy-chd-privacy-policy",
@@ -38,7 +38,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c174bdf0b5e130c93bac84ed3e7ed4491a740575"
+        "snapshotId": "373fef1620434757839bdcdcd3e26ab271f26c53"
       },
       {
         "id": "privacy-ads-privacy",
@@ -77,7 +77,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "d2c0de3cb1fa822688efbdbd88659c06a85b6846"
+        "snapshotId": "e2763a67966c89e7cec0ddb14df01ffc68d18d72"
       },
       {
         "id": "terms-ldu",
@@ -91,7 +91,7 @@
         "fetch": "https://www.snap.com/terms/us-privacy?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "1111f767717501ebe1512c63f7e66fed1ce8c954"
+        "snapshotId": "9c12f3ed6d0e478da238965c59a7849a662b147f"
       },
       {
         "id": "terms-personal-data",
@@ -107,9 +107,6 @@
         "mimeType": "text/html",
         "snapshotId": "428cb7c121a982610c3717b77d179bab798d5e44"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/us-privacy?lang=en-US'"
     ]
   }
 }
