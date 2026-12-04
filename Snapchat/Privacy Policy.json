@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-03T13:18:51.582Z",
+    "date": "2026-12-04T01:19:18.696Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3fe7dfd1a8ae198d7696bccf97226db6b05322be"
+        "snapshotId": "da0a6f65770dcbfc255b2ad8a896f4b37e2d0b78"
       },
       {
         "id": "privacy-privacy-policy-us-state-privacy-notice",
@@ -51,7 +51,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "3c7abcde5d9baaf6b7e30501622b1a48cb2182fc"
+        "snapshotId": "5a7264fa71f5f2f852407ac3e6a87a14e59ca40d"
       },
       {
         "id": "privacy-privacy-by-product",
@@ -64,7 +64,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "bfb5d4485f919ac22a6816263749b87dded55f32"
+        "snapshotId": "d2eee68a7b1a28e7c80b3101eb1f6a7a4af577dc"
       },
       {
         "id": "privacy-your-information",
@@ -77,14 +77,14 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "82256600ea8f2e6630226a8e0c361ada77d4c350"
+        "snapshotId": "d2c0de3cb1fa822688efbdbd88659c06a85b6846"
       },
       {
         "id": "terms-ldu",
         "fetch": "https://www.snap.com/terms/ldu?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "2f6c36ab77cde2c1f1f26b2129f229bd58a9e036"
+        "snapshotId": "7d2aa175c617a2d6e4adb5248b9fdf5af5c3fe93"
       },
       {
         "id": "terms-us-privacy",
@@ -98,20 +98,18 @@
         "fetch": "https://www.snap.com/terms/personal-data?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "25c4f8859ee9f01eeb031425be116dd42cffa9a0"
+        "snapshotId": "135ab798f46779997d10f532fc8c5d1128b7593a"
       },
       {
         "id": "terms-standard-contractual-clauses",
         "fetch": "https://www.snap.com/terms/standard-contractual-clauses?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "d3c6daf207903a8701aa8be983e5349bf9c9fe18"
+        "snapshotId": "428cb7c121a982610c3717b77d179bab798d5e44"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/ldu?lang=en-US'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/us-privacy?lang=en-US'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/personal-data?lang=en-US'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/us-privacy?lang=en-US'"
     ]
   }
 }
