@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-05T01:35:04.530Z",
+    "date": "2026-12-05T13:18:17.838Z",
     "serviceName": "Shein",
     "sourceDocuments": [
       {
@@ -12,7 +12,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "78c213c6d37ffd83fc94b2206b4f2d5676740fcb"
+        "snapshotId": "86f01c299adfeebd04b9f0c0f711dc546fd6a096"
       },
       {
         "id": "privacy-policy",
@@ -27,7 +27,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1ba26ca785517157d20e54ab6671d975b83e0581"
+        "snapshotId": "7cef1edb646d9e8bec4cc99a05a383257062058e"
       },
       {
         "id": "Privacy-Security-Policy-a-282",
@@ -35,13 +35,8 @@
         "select": "#j-security-article",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d96a229dc7fb8fd146d0c2c6dc33ac13364a0fe8"
+        "snapshotId": "d51b904d6da14d2e5f04c99773b0ae105da891f6"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 500 when trying to fetch 'https://us.shein.com/us/Privacy-Security-Policy-a-282.html'"
-      ]
-    }
+    ]
   }
 }
