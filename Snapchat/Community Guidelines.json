@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-07T01:19:12.518Z",
+    "date": "2026-12-07T13:19:28.250Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "74c545a514ac7fb20970e04f547a875dd47e5ac3"
+        "snapshotId": "a20b481bcc3d21238338d496eca90827a4dfd1e4"
       },
       {
         "id": "privacy-transparency-community-guidelines-severe-harm",
@@ -27,7 +27,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e52694b45cbcba2867464bc8f379155266f920d5"
+        "snapshotId": "8449a4d3b5b33478ab294665c0cc0a04ac777af8"
       },
       {
         "id": "policy-policy-community-guidelines-threats-violence-harm",
@@ -39,7 +39,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8fa104d1925fd8c26627e4cdabce6602b16f98f7"
+        "snapshotId": "ae6b2b7210b40b629149f3500321feaf4989ecd1"
       },
       {
         "id": "policy-policy-community-guidelines-illegal-regulated-activities",
@@ -75,7 +75,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "22e9b20c28705c93136fea8d075a5c3c72211b08"
+        "snapshotId": "15ede128eb0d40ca9474908c6853913eeb3efa3a"
       },
       {
         "id": "policy-policy-community-guidelines-sexual-content",
@@ -87,7 +87,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9fea95274bc897b714ec296afe423a0d8b23a260"
+        "snapshotId": "8e8e40d5b0257e0de459a8773a308135d21f168e"
       },
       {
         "id": "policy-content-guidelines-recommendation-eligibility-recommendation-eligibility-false-deceptive-information",
@@ -99,11 +99,8 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "05278316eb2f503bc8d3562e06ede15bf3bdac5f"
+        "snapshotId": "54c31f612cbbcb39e5607a4a710367fe85f3b35c"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"main\" matches an empty content in the web page at 'https://values.snap.com/privacy/transparency/community-guidelines/severe-harm?lang=en-US'"
     ]
   }
 }
