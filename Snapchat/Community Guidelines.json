@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-06T01:18:57.906Z",
+    "date": "2026-12-07T01:19:12.518Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "29b8b36c966a5146d6ac1f88fe2f9d57641632e7"
+        "snapshotId": "74c545a514ac7fb20970e04f547a875dd47e5ac3"
       },
       {
         "id": "privacy-transparency-community-guidelines-severe-harm",
@@ -27,7 +27,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "bf05c91755d1915a05d5ca707648f455d89cd9f9"
+        "snapshotId": "e52694b45cbcba2867464bc8f379155266f920d5"
       },
       {
         "id": "policy-policy-community-guidelines-threats-violence-harm",
@@ -39,7 +39,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ab587d5ce005eceaf8bd0f7074e6c88e8c3fac6b"
+        "snapshotId": "8fa104d1925fd8c26627e4cdabce6602b16f98f7"
       },
       {
         "id": "policy-policy-community-guidelines-illegal-regulated-activities",
@@ -51,7 +51,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9d7fbcd9462cd23a237cb6eea2e257504dbf5dcf"
+        "snapshotId": "cc891b9a6f55a75d1e277077eb40814354fbb292"
       },
       {
         "id": "policy-policy-community-guidelines-hateful-content-terrorism-violent-extremism",
@@ -63,7 +63,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "bb63481ee30ed21fb66676e3fe83f7728bf1c843"
+        "snapshotId": "8d0ffb5db938db13c4bbb90494fd96f704e64b2b"
       },
       {
         "id": "policy-policy-community-guidelines-harassment-bullying",
@@ -75,7 +75,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1d9a8b72140a0b20996662d7333426a4e374444b"
+        "snapshotId": "22e9b20c28705c93136fea8d075a5c3c72211b08"
       },
       {
         "id": "policy-policy-community-guidelines-sexual-content",
@@ -87,7 +87,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e5ade0fa7f5295474cdaa6d6e008a09d53c596b7"
+        "snapshotId": "9fea95274bc897b714ec296afe423a0d8b23a260"
       },
       {
         "id": "policy-content-guidelines-recommendation-eligibility-recommendation-eligibility-false-deceptive-information",
@@ -99,8 +99,11 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b11b6e3bcae1579148cebe62ae895129bb90a3aa"
+        "snapshotId": "05278316eb2f503bc8d3562e06ede15bf3bdac5f"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"main\" matches an empty content in the web page at 'https://values.snap.com/privacy/transparency/community-guidelines/severe-harm?lang=en-US'"
     ]
   }
 }
