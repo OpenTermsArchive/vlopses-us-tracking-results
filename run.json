@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-60293d54-6da8-45fb-844b-bcd4890a97c4",
+  "runId": "ota-run-e252bacd-4fcf-46bb-a59c-9b20e6531f9f",
   "collectionId": "vlopses-us",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-11T00:30:05.007Z",
-    "endDate": "2026-12-11T01:35:05.550Z",
+    "startDate": "2026-12-11T12:30:05.195Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "2204b4c11e7751fb78e3eeec8192ece8e2033c03",
@@ -14,21 +14,16 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 183,
-    "failed": 10
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 193,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Trackers Policy"
-      }
-    ],
+    "recoveries": [],
     "reasonChanges": []
   },
   "transientErrors": 0
