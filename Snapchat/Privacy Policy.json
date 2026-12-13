@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-12T13:18:41.988Z",
+    "date": "2026-12-13T01:19:11.872Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "38e777bb860adbce62a51d80aa70212be54505da"
+        "snapshotId": "50e87f6ec9fe1b91a2a4b156d77045ad80153dfd"
       },
       {
         "id": "privacy-privacy-policy-us-state-privacy-notice",
@@ -51,7 +51,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "27345902062742ec4e71b05e5e79a9904eee7cce"
+        "snapshotId": "a15ce25524d540d76161b7dee0219a9a0282195c"
       },
       {
         "id": "privacy-privacy-by-product",
@@ -64,7 +64,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "146b0f2eb48a8eb6c69817c2f9029b9843a8746f"
+        "snapshotId": "e1368fd4b31779460006c9b6d36dbc3614161917"
       },
       {
         "id": "privacy-your-information",
@@ -77,36 +77,39 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4373d16025a8b93368adec0e16fee2da5d89aa4c"
+        "snapshotId": "3e80572b25f326e39bb62f862c8e7e9db5074936"
       },
       {
         "id": "terms-ldu",
         "fetch": "https://www.snap.com/terms/ldu?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "095c3724a8309d681f90aa459413407e9b6a95cd"
+        "snapshotId": "36ce2976fde68e905f517957654aa6a6f37082c7"
       },
       {
         "id": "terms-us-privacy",
         "fetch": "https://www.snap.com/terms/us-privacy?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "c8cc32e166d1024ad97e4600bb4ff2c464f4746a"
+        "snapshotId": "d1566f5797f77f1a8e22a9dbc2fdcb680650bd2c"
       },
       {
         "id": "terms-personal-data",
         "fetch": "https://www.snap.com/terms/personal-data?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "d2e098b63231216cc670ad9d30abc5d8d9ff874b"
+        "snapshotId": "27e1ead6a0b29972c1fad551e785a72dfc7cdbd2"
       },
       {
         "id": "terms-standard-contractual-clauses",
         "fetch": "https://www.snap.com/terms/standard-contractual-clauses?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "f9c5415ea391a2a9fc35d0d675f91f473545064f"
+        "snapshotId": "42bb2126066451be525226eeecc3466f6f742ad1"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/ldu?lang=en-US'"
     ]
   }
 }
