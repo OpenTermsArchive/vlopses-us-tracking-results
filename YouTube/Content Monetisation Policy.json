@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T01:34:02.988Z",
+    "date": "2026-12-15T01:36:15.612Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "9fd73b5d0f715dc35d6bf97bfca00fc3459e999f"
+        "snapshotId": "d1c06d3a1485f7290f14e53894cb857203b939f6"
       },
       {
         "id": "youtube-answer-12504220",
@@ -30,7 +30,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "77619a64cc6d6220816b9e40d3ef3eb2d6dc2d1e"
+        "snapshotId": "a009d4394ecf09a01c305ac9a8880b2e4642ccda"
       },
       {
         "id": "youtube-answer-13195878",
@@ -44,7 +44,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b2c1e30a6b081b10c7191b0cd44978ea1220bd24"
+        "snapshotId": "1f4665efe003a68c89442527bea5c0b24042630e"
       },
       {
         "id": "youtube-answer-15427201",
@@ -58,8 +58,11 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "841c1cd36f48b3ee60cef454ba64d8a24c213fd0"
+        "snapshotId": "3201d8b06fef80bdeedcaf4ddf57b147a3818f15"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \".article-container\" has no match in the web page at 'https://support.google.com/youtube/answer/13195878'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
