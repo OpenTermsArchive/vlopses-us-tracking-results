@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-15T01:38:18.331Z",
+    "date": "2026-12-15T13:36:44.275Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           ".mobile-only"
         ],
         "mimeType": "text/html",
-        "snapshotId": "34ab763c2ace25c4a20bd89acbcf2d2c1a941ecd"
+        "snapshotId": "bba6e5d37bbd541664e933c94841c6ea92aeda20"
       },
       {
         "id": "youtube-answer-185111",
@@ -28,7 +28,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "25399002244b1310f790a8a77f1429224862aa8e"
+        "snapshotId": "5795fe546e2ea7ee2ebb2f2183ffceb65cc5c7f7"
       },
       {
         "id": "youtube-answer-9288567",
@@ -41,7 +41,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8ffd781372bfa0aa2871815301ae18c9d26107cb"
+        "snapshotId": "28d06187f4fcf3c392bfaa340686eca524bf4c06"
       },
       {
         "id": "youtube-answer-2801973",
@@ -54,7 +54,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a1617dd6917323826324e4aaa101c985351cf7af"
+        "snapshotId": "0229592bd5b40516bd13223e255fd03055a67753"
       },
       {
         "id": "youtube-answer-2801947",
@@ -67,7 +67,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "06060b41a1bc70bb758065485e77dd1095d0958f"
+        "snapshotId": "849aca7a08a66ed59cd56076ae6a4e028874a3a3"
       },
       {
         "id": "youtube-answer-9054257",
@@ -80,7 +80,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "663d85b87c86de35583941e4c4876b35f9b85b1a"
+        "snapshotId": "87b462df5dad66f54a8596c062373bde30f325e0"
       },
       {
         "id": "youtube-answer-3399767",
@@ -93,7 +93,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "ee5d26b80ae821ac2aea6cfc0c3c79bf1997bbe5"
+        "snapshotId": "2a1461744ec3e63fd38e4573c77aa9f63507548a"
       },
       {
         "id": "youtube-answer-9713446",
@@ -106,7 +106,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "fc34250b7e1033c564fbd067f12c4efddc1d87ea"
+        "snapshotId": "55a7055e1f802291ad3b0c956aa82967cee14f7e"
       },
       {
         "id": "youtube-answer-2801981",
@@ -119,7 +119,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "90a4c0c7f78ece0b8d664c1411e2a556ca7cf6bf"
+        "snapshotId": "236c243fbe164e1585ad0a569c5cf113017579ab"
       },
       {
         "id": "youtube-answer-2802002",
@@ -132,7 +132,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e6f4e42e6b35a299a14fef56543b049063629809"
+        "snapshotId": "586abc0b43976b25d5dd2f6d7b1d13050f50bc21"
       },
       {
         "id": "youtube-answer-9229980",
@@ -145,7 +145,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4a7cab38ce0011cd71e8399eb14d7fe3d52b8c3a"
+        "snapshotId": "7642b8d2247f058030810177fc9f492006a623f4"
       },
       {
         "id": "youtube-answer-2801999",
@@ -158,7 +158,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a2355668376c06a57c6138d7bfdd9866b9fdac87"
+        "snapshotId": "99d5f78d5fadb1d25458961f98db37737d347655"
       },
       {
         "id": "youtube-answer-2802245",
@@ -171,7 +171,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "64b357083e4fac1259e13d4dad954e49738709a7"
+        "snapshotId": "d28ec696398aac7a91a3485029f7bd048763a5c0"
       },
       {
         "id": "youtube-answer-10072685",
@@ -184,7 +184,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "fb2fc8961a9f27a25ddecbd11830579ebde8fe84"
+        "snapshotId": "0b27385aeace5804dd0bce5d99fe8676aca1f61e"
       },
       {
         "id": "youtube-answer-2801964",
@@ -197,7 +197,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6e858c534d849e7ec5017bd309b39d3b01b803b7"
+        "snapshotId": "480d6937a7a34413b7ab4d6e328fce1bca9db7c4"
       },
       {
         "id": "youtube-answer-2802008",
@@ -210,7 +210,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c14e644bfbdecdb0a7025d0d4fc7215d86d53d5f"
+        "snapshotId": "ea1e553a69021bd1435fc177fb4ec35859c63f5f"
       },
       {
         "id": "youtube-answer-9229472",
@@ -223,7 +223,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4da3e26f9b98a61542855e761a813f76640b6d8c"
+        "snapshotId": "45fdd967978190746a79a2ffa0faa2352fde86a0"
       },
       {
         "id": "youtube-answer-2801939",
@@ -236,7 +236,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6fcdcca4451ea2a912d9423c233e8ff6a4346c42"
+        "snapshotId": "5b79c25e4a2dafb0fa583f6b30b3bd770be7ea89"
       },
       {
         "id": "youtube-answer-2802268",
@@ -249,7 +249,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "24394fa2c4007bba44e6804eb042edc0955cd561"
+        "snapshotId": "7286b1f825d5733acb41ab8551dd3f691e33677b"
       },
       {
         "id": "youtube-answer-9229611",
@@ -262,7 +262,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "08f015326b931baeab72ced7a75ea853d9d36fb9"
+        "snapshotId": "7b2c5edc9859ff56e8b39feb60fa584455eb8257"
       },
       {
         "id": "youtube-answer-7667605",
@@ -275,7 +275,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8a71c77ed888b08c0cc17f47ca62ba811ed6c453"
+        "snapshotId": "669a8110a3073e062fb6f52c7b254515d2b2c617"
       },
       {
         "id": "youtube-answer-10834785",
@@ -288,7 +288,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "7c4b2fbcd69e3d8bea78824003dfca95b5acd0bc"
+        "snapshotId": "aa9b13384a0c74487ae85552a4f67a476e8aee9f"
       },
       {
         "id": "youtube-answer-10835034",
@@ -301,7 +301,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "250e8fc55b6304ea663b832882cc77502a521414"
+        "snapshotId": "90fd191eefd960baadcbde7fe6629856fc1137fc"
       },
       {
         "id": "youtube-answer-13813322",
@@ -314,7 +314,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "14a0c0473c349660288b2e23abca07b013484e74"
+        "snapshotId": "d629ece44ecad26f701077069fcbeeeeea6c3632"
       },
       {
         "id": "youtube-answer-6345162",
@@ -327,14 +327,8 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "29f0736f7606e12a083c2c782041267045865cd6"
+        "snapshotId": "b1d7807040b3ce1d421e8a962450ab056927c4c0"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \".article-container\" has no match in the web page at 'https://support.google.com/youtube/answer/3399767'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content.",
-      "[extraction] Extract failed: The provided selector \".article-container\" has no match in the web page at 'https://support.google.com/youtube/answer/9713446'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content.",
-      "[extraction] Extract failed: The provided selector \".article-container\" has no match in the web page at 'https://support.google.com/youtube/answer/10072685'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content.",
-      "[extraction] Extract failed: The provided selector \".article-container\" has no match in the web page at 'https://support.google.com/youtube/answer/10834785'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
