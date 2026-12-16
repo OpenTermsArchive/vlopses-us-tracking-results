@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-16T01:19:09.062Z",
+    "date": "2026-12-16T13:19:31.504Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "09b5c350bed5ab05fa9e9997e610d29916f5f626"
+        "snapshotId": "54584eec5c4e6b2ea0b7f5c4d42ca9f25f8815e1"
       },
       {
         "id": "privacy-transparency-community-guidelines-severe-harm",
@@ -27,7 +27,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "36fcb414e67d803b37f575fdcfdd97e085f7b7f5"
+        "snapshotId": "b9c5374d200756b6d637ff5395b2f40eda6cdf2b"
       },
       {
         "id": "policy-policy-community-guidelines-threats-violence-harm",
@@ -39,7 +39,7 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "06a96549dc7bb617c657a5ce0265a312b2c4a21b"
+        "snapshotId": "f7f56df1e0ada99d177b41ad41ce431edd23adac"
       },
       {
         "id": "policy-policy-community-guidelines-illegal-regulated-activities",
@@ -99,11 +99,8 @@
           "footer"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b9697028df3ee3e2e13ec2bd3c61800be3ae61d9"
+        "snapshotId": "07022a77a06d880137a57e83a710f6f6f46f3d32"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"main\" matches an empty content in the web page at 'https://values.snap.com/privacy/transparency/community-guidelines/severe-harm?lang=en-US'"
     ]
   }
 }
