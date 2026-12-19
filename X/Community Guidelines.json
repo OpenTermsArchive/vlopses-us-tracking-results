@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T01:33:21.614Z",
+    "date": "2026-12-19T01:40:06.886Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f4f903a72868d51e216af4e7536a1de0e43772f6"
+        "snapshotId": "f5c339a8f24f122c01949d7a3bb54003267ecf42"
       },
       {
         "id": "en-rules-and-policies-violent-content",
@@ -20,7 +20,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c0e7c36f1288e27133cf8a72791fdf4046b4d1c4"
+        "snapshotId": "e331bd089b00e39bc3b0ad30c42137c3b1fd5081"
       },
       {
         "id": "en-rules-and-policies-violent-entities",
@@ -29,7 +29,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b19d6db721616ae165f818b99565c2a9896602a5"
+        "snapshotId": "824524318a373e6ba4b21187d632c5bc1bd4057c"
       },
       {
         "id": "en-rules-and-policies-child-safety",
@@ -38,7 +38,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0cc248f5e327680c40e6d7481cb4a48d54039169"
+        "snapshotId": "238ad3f7c8cb8ebc454db983f6193a52bea75c20"
       },
       {
         "id": "en-rules-and-policies-abusive-behavior",
@@ -47,7 +47,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bd227fc0b70ca508447aa48d24cc75e544e1207f"
+        "snapshotId": "2dd16aff31d3527d4eccb99ac28424e329d6f50a"
       },
       {
         "id": "en-rules-and-policies-hateful-conduct-policy",
@@ -56,7 +56,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "923d8c3292f2ce98c165dd3c139d745887115e62"
+        "snapshotId": "be46a6561f0651241c7fa4a1bf8276394d243ac2"
       },
       {
         "id": "en-rules-and-policies-perpetrators-of-violent-attacks",
@@ -65,7 +65,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "99e62edf2255523f6e9b98a0c6de07c14f4094e0"
+        "snapshotId": "eb61dccc7b7df2041d98ca6181b95205514a5cde"
       },
       {
         "id": "en-rules-and-policies-glorifying-self-harm",
@@ -74,7 +74,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "16c8e06550dd9f78b430a89e95858b59846d5d63"
+        "snapshotId": "3c80d0efd84ef165eb8a2dc283f7bdd4f5a4bc4e"
       },
       {
         "id": "en-rules-and-policies-adult-content",
@@ -83,7 +83,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c3e3daa0f41cf0b1b8626b04977a83f9f2b1d693"
+        "snapshotId": "669a0b17644d7cb778ad73310704939d2b67dd11"
       },
       {
         "id": "en-rules-and-policies-shopping-policies",
@@ -92,7 +92,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bf071b613b5fbd0b33166ce991fa2b641333a4ca"
+        "snapshotId": "65b7fe38d893204d7b657547e2841790de46b1e3"
       },
       {
         "id": "en-rules-and-policies-personal-information",
@@ -101,7 +101,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cfa6e2b5d4dfb1b014c7d792f596316f2abd0a2e"
+        "snapshotId": "ffd75f7195ea7a7f912856d3152c6dd813221489"
       },
       {
         "id": "en-rules-and-policies-intimate-media",
@@ -110,7 +110,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3c7ec8061efcec59c154e6d8d210ac3bf14d6bf9"
+        "snapshotId": "134dacca740dc755b08369c197e0a9f5778ef392"
       },
       {
         "id": "en-rules-and-policies-platform-manipulation",
@@ -119,7 +119,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "aca19d332bed67efa4b7e1c2cd97ad607ef7653e"
+        "snapshotId": "0e97d63762bb0c7f8b838ba1b715237564ea967a"
       },
       {
         "id": "en-rules-and-policies-election-integrity-policy",
@@ -128,7 +128,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "85b50aee7c5a9df65d9aec1b12a41c3182677bef"
+        "snapshotId": "b8a36b9a08e8abe6f351035e654b84af585bdfee"
       },
       {
         "id": "en-rules-and-policies-twitter-impersonation-and-deceptive-identities-policy",
@@ -137,7 +137,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e679363d53ec35c077381c9a9b4d2d01ac337b1b"
+        "snapshotId": "8cfbb085b742c868403d9b07225bac6c60344806"
       },
       {
         "id": "en-rules-and-policies-manipulated-media",
@@ -146,7 +146,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d54ac8be676d69216892eccf50fc6fed0af606ed"
+        "snapshotId": "252cdecc3b632d2482424cf88e01ce824b4c145b"
       },
       {
         "id": "en-rules-and-policies-x-trademark-policy",
@@ -155,7 +155,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3bc8a9cc24ea02f58e23bc05120cd02d8608516c"
+        "snapshotId": "d27a828fe7ebb60c6ef4b8d49bca24950a4695e8"
       },
       {
         "id": "en-rules-and-policies-x-username-squatting",
@@ -164,7 +164,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b16a6b252a6379f86a582551bf424fe8a9f1a352"
+        "snapshotId": "e381794a54549bd6d27e6e458a9b33527be332db"
       },
       {
         "id": "en-rules-and-policies-copypasta-duplicate-content",
@@ -173,7 +173,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "91ff7814e0f6b3733848989f2f59f15df4613e3c"
+        "snapshotId": "49f972b422600816df88de30deae1330c4907d7f"
       },
       {
         "id": "en-rules-and-policies-financial-scam",
@@ -182,7 +182,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "494aca3d2d1629bcc29d08528d806ae000927f69"
+        "snapshotId": "431bcc5784696d391b21d3ed460c028ea9c7587a"
       },
       {
         "id": "en-rules-and-policies-abusive-profile",
@@ -191,7 +191,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "84f72eec60bec865a06d148c5362861ad87d6ea7"
+        "snapshotId": "6009ba5515670171115f0d83b2c591a4d428baf3"
       },
       {
         "id": "en-rules-and-policies-automated-claims-policy",
@@ -200,7 +200,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4ac5e1c037025f3156ef9e4f21aff89a50e02ba3"
+        "snapshotId": "c44e12ac31095d3c28a460aa9245f71b166faadf"
       },
       {
         "id": "en-rules-and-policies-counterfeit-goods-policy",
@@ -209,7 +209,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ff9bef9dc92d3c7beeaf130525cc1158b1942d51"
+        "snapshotId": "6d87ced420a18a0d30e9629ed42ad73e2db15927"
       },
       {
         "id": "en-rules-and-policies-public-interest",
@@ -218,7 +218,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "702b1ced420d222052b71bfb9ef86eb4ff5969f9"
+        "snapshotId": "702a8b8441cb2a766aecfd6ecbb860ca250b6299"
       },
       {
         "id": "en-rules-and-policies-x-limits",
@@ -227,7 +227,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c1c083bbc04e02ae4c61eb039735f83b75b8adb4"
+        "snapshotId": "07cf0bb78c86e1e33689ffe7a968a13045287d0c"
       },
       {
         "id": "en-rules-and-policies-x-reach-limited",
@@ -236,7 +236,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5b8d49a8a8174bc754b377ba4d266d34d3a81f81"
+        "snapshotId": "6fd809aaa6387b4336b59b10cc68ccad8a150f67"
       },
       {
         "id": "en-rules-and-policies-enforcement-options",
@@ -245,7 +245,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "964fc8d45b6e0ee9dc7372f51ac6dcbcae173889"
+        "snapshotId": "9aa4a4560f981725c89c67ce28854fbb20875b92"
       },
       {
         "id": "en-rules-and-policies-x-moments-guidelines-and-principles",
@@ -254,7 +254,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "81a43c3acb8d1969167129e720ad3d218b946193"
+        "snapshotId": "51eab8851ee5203d0e0494c94ebe8194bb0336c5"
       },
       {
         "id": "en-rules-and-policies-fair-use-policy",
@@ -263,7 +263,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f4f352c8eca75f954e13a16092c13d0cc20ab6f1"
+        "snapshotId": "a4777d3c514bbf6af692cecf10c402618350d761"
       },
       {
         "id": "en-rules-and-policies-enforcement-philosophy",
@@ -272,7 +272,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9a7bde63f8c85bf90de4381420a44e2028d16496"
+        "snapshotId": "459e86f802eaea114ec8c0b26bbe74fdd6f656d9"
       },
       {
         "id": "en-rules-and-policies-media-literacy-plan",
@@ -281,8 +281,13 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "caeae826281642feab8856279f1ca00d9385215d"
+        "snapshotId": "14e0026aa60fd8c1af9e2e42c0d81ba13a293748"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/enforcement-philosophy'"
+      ]
+    }
   }
 }
