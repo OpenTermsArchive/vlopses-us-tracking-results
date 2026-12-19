@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-19T01:40:06.886Z",
+    "date": "2026-12-19T13:33:23.435Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f5c339a8f24f122c01949d7a3bb54003267ecf42"
+        "snapshotId": "671a45a00c149a71b2787d8bff441835a99b3280"
       },
       {
         "id": "en-rules-and-policies-violent-content",
@@ -29,7 +29,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "824524318a373e6ba4b21187d632c5bc1bd4057c"
+        "snapshotId": "8404856630d0c1445cc99286527c221c5e771746"
       },
       {
         "id": "en-rules-and-policies-child-safety",
@@ -83,7 +83,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "669a0b17644d7cb778ad73310704939d2b67dd11"
+        "snapshotId": "36ed87cc302d39a487c392613de043ef422439c8"
       },
       {
         "id": "en-rules-and-policies-shopping-policies",
@@ -110,7 +110,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "134dacca740dc755b08369c197e0a9f5778ef392"
+        "snapshotId": "6f3c75b36ad37a4f27057f94a80898821cfdb20b"
       },
       {
         "id": "en-rules-and-policies-platform-manipulation",
@@ -155,7 +155,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d27a828fe7ebb60c6ef4b8d49bca24950a4695e8"
+        "snapshotId": "83018fcb7cc076d553e79c086b0ad55018dc4a5f"
       },
       {
         "id": "en-rules-and-policies-x-username-squatting",
@@ -182,7 +182,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "431bcc5784696d391b21d3ed460c028ea9c7587a"
+        "snapshotId": "19f8cf547981f6556e4d3a855b58847b4b05a36f"
       },
       {
         "id": "en-rules-and-policies-abusive-profile",
@@ -200,7 +200,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c44e12ac31095d3c28a460aa9245f71b166faadf"
+        "snapshotId": "2704b8c3fbb85496a0e55cef9f337ff735af9e8a"
       },
       {
         "id": "en-rules-and-policies-counterfeit-goods-policy",
@@ -218,7 +218,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "702a8b8441cb2a766aecfd6ecbb860ca250b6299"
+        "snapshotId": "43f869e7feeaba6ba70f1ea7a862ea91ce1e99d5"
       },
       {
         "id": "en-rules-and-policies-x-limits",
@@ -236,7 +236,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6fd809aaa6387b4336b59b10cc68ccad8a150f67"
+        "snapshotId": "47cb79b8fe9912b6adb23f48d5523853f9347181"
       },
       {
         "id": "en-rules-and-policies-enforcement-options",
@@ -245,7 +245,7 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9aa4a4560f981725c89c67ce28854fbb20875b92"
+        "snapshotId": "eff68cf7c8f52cd01348f07cd9c2d1b59b79867f"
       },
       {
         "id": "en-rules-and-policies-x-moments-guidelines-and-principles",
@@ -281,13 +281,8 @@
         "remove": "[aria-label=\"Breadcrumbs\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "14e0026aa60fd8c1af9e2e42c0d81ba13a293748"
+        "snapshotId": "89e8df6a0a61317e8d9aeeaa4ded3215b605eec1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/enforcement-philosophy'"
-      ]
-    }
+    ]
   }
 }
