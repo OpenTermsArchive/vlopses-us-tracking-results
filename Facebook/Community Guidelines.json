@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-12T01:09:10.011Z",
+    "date": "2026-12-19T13:09:20.200Z",
     "serviceName": "Facebook",
     "sourceDocuments": [
       {
@@ -24,7 +24,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c148770b9f7fba55d2598519861e2a711a0b11e9"
+        "snapshotId": "deaa2ce4bb07119f69709ab385acbbe9c7805c96"
       },
       {
         "id": "policies-community-standards-violence-incitement",
@@ -52,7 +52,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6f3f61bcc2b4548ab517ced0d95fc8109b5fd92c"
+        "snapshotId": "5b1d56fed13fb7fc47903e293c933dbb0ee869bd"
       },
       {
         "id": "en-us-policies-community-standards-coordinating-harm-promoting-crime",
@@ -80,7 +80,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "29592e2103629e37f31c84847dd4fb71c210ca28"
+        "snapshotId": "4f1b9fc7d86cb001fe35abec4bd8547553ada79a"
       },
       {
         "id": "en-us-policies-community-standards-restricted-goods-services",
@@ -108,7 +108,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6cd15b4be76eaa595dc6c14602e6da18d68abf10"
+        "snapshotId": "0dd8a47dce27ec1585bfb081c9ae6bfa95c8eab0"
       },
       {
         "id": "policies-community-standards-fraud-and-scams",
@@ -136,7 +136,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "efbba0d0516848c21672c3a50dcab7b06f431080"
+        "snapshotId": "f0d0f829157f70043d711b702a91bd4505d8e46e"
       },
       {
         "id": "en-us-policies-community-standards-suicide-self-injury",
@@ -164,7 +164,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4d983d821d6f69cf6adcd2a1de74bb0c5059a684"
+        "snapshotId": "c175e9a11894ea1a1c72cdd0b71655f69354fc94"
       },
       {
         "id": "en-us-policies-community-standards-child-sexual-exploitation-abuse-nudity",
@@ -192,7 +192,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b282bb87735e7c4fee14fea32608edd5b0840edd"
+        "snapshotId": "dfde5ee0a9a667b54257e273f6848312aa565a42"
       },
       {
         "id": "en-us-policies-community-standards-adult-sexual-exploitation",
@@ -220,7 +220,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4d5dadc64d7220f01ef570c0c93ca8a60626816b"
+        "snapshotId": "b42fe0d51c22bdb5160de23b42e698c9f7b5b1f1"
       },
       {
         "id": "en-us-policies-community-standards-bullying-harassment",
@@ -248,7 +248,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a2e7bdd80aa89d21cd9fe1d9e5dbb85683d58664"
+        "snapshotId": "eabe326670fd412062c5d7dc01eb1af5f93c1150"
       },
       {
         "id": "en-us-policies-community-standards-human-exploitation",
@@ -276,7 +276,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c01c7df09638af2b97a6821d195d1e07c64dffe0"
+        "snapshotId": "6de4c35988dbbeb319ca3525c77c15924256b11f"
       },
       {
         "id": "en-us-policies-community-standards-privacy-violations",
@@ -304,7 +304,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "17f4f603e660f857e04b232204454b2eda7ec28e"
+        "snapshotId": "6b5f43e6a0f629499c85d49670a6a0b57ce5f2f0"
       },
       {
         "id": "en-us-policies-community-standards-hateful-conduct",
@@ -332,7 +332,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "32853a7c20dd5b63c1429c567b833dbcbdf5db1a"
+        "snapshotId": "ef685a639b5b343ee078f59b6caabc85c24eafbc"
       },
       {
         "id": "en-us-policies-community-standards-violent-graphic-content",
@@ -360,7 +360,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "82633cf2c26eba876ec21baf716dfa747a1b5328"
+        "snapshotId": "63e6e8ddc981e1847b88daaad8a7186ce005daf7"
       },
       {
         "id": "en-us-policies-community-standards-adult-nudity-sexual-activity",
@@ -388,7 +388,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9409fffe3ee17b5c0c0f96b297697f435e55a476"
+        "snapshotId": "1b0bb7fb51882264c6c45f76f157d037b6a5fedd"
       },
       {
         "id": "en-us-policies-community-standards-sexual-solicitation",
@@ -416,7 +416,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "689a641ced2911358e8b910b724a5798027e1c20"
+        "snapshotId": "b260a8aed993f67d0346bd62a637ce4b61f2da50"
       },
       {
         "id": "en-us-policies-community-standards-account-integrity",
@@ -444,7 +444,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "435f3d3d9e02fee743111ac20d5c0c414f76f880"
+        "snapshotId": "f191243dbecea826d8ddeab27f1ae19c0a59ec55"
       },
       {
         "id": "en-us-policies-community-standards-authentic-identity-representation",
@@ -472,7 +472,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c2a1435d769e3e086da1c1f09369bc18e629d7ba"
+        "snapshotId": "9dd1c4eb74c7c196cbf17cde87cc76cefb36d166"
       },
       {
         "id": "en-us-policies-community-standards-spam",
@@ -500,7 +500,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d2c372b1e111a6d43528d1461a9a1faa7a1f98d5"
+        "snapshotId": "213877f47a5ca322ca7911d59d28559f67032411"
       },
       {
         "id": "en-us-policies-community-standards-cybersecurity",
@@ -528,7 +528,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0c7e80b098e9beca6c7146a89b931bd7696bf0f7"
+        "snapshotId": "d6ded260ff0b516f5b37a154b48d63976ff0c4f4"
       },
       {
         "id": "en-us-policies-community-standards-inauthentic-behavior",
@@ -556,7 +556,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2ada59f49c18426879e012d0ba000f4e28fab84a"
+        "snapshotId": "38d2a91af81fc0007523a5b52fbb06f74b6ccccd"
       },
       {
         "id": "en-us-policies-community-standards-misinformation",
@@ -584,7 +584,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "363347338d948f6f96fbd9fcefbb9de0127719a8"
+        "snapshotId": "2f27ead0f926c105b8723c06f16d129aa0180f60"
       },
       {
         "id": "en-us-policies-community-standards-memorialization",
@@ -612,7 +612,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1a341475b778c6a58ca8b35ded63330ebbd34c9a"
+        "snapshotId": "279e63031880f9c1a1c8869934ebf2c77ceb2b1d"
       },
       {
         "id": "en-us-policies-community-standards-intellectual-property",
@@ -640,7 +640,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1fa2403da8c31cdc5b75dfbe042404df5977968a"
+        "snapshotId": "b13898a96de45cf15d490c092e3a1f1bdfe91768"
       },
       {
         "id": "en-us-policies-community-standards-meta-intellectual-property",
@@ -668,7 +668,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e17fd38d9f5cadf95f8e202fddf5b969068cdf01"
+        "snapshotId": "6dc220409a2d544571dd5e859e007c5d606283f3"
       },
       {
         "id": "en-us-policies-community-standards-user-requests",
@@ -696,7 +696,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1e4cdbd6b20c685c2e91d5b9b37d34f22ba7d7e3"
+        "snapshotId": "65f2a860445c6df088fc08366ebdb0d19238caab"
       },
       {
         "id": "en-us-policies-community-standards-additional-protection-minors",
@@ -724,7 +724,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "584007a396155bbfc4251c0c31b53dbd488d0c15"
+        "snapshotId": "fb1bb0ee387f4d73e71eb806d9742655971bbe47"
       },
       {
         "id": "help-1257205004624246",
@@ -745,7 +745,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "790eea298892dd3319cc1563352c6e006a0388c4"
+        "snapshotId": "3ba881349ffb944023b46b5e4526e4ac779694a6"
       },
       {
         "id": "policies_center-pages_groups_events",
@@ -777,11 +777,12 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6392b607f22673e76f0bbb77fa434d7d39cab0eb"
+        "snapshotId": "076326189eb87f6efe5d98078f2bd0e5afdc5181"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The \"end\" selector has no match in document in: {\"startBefore\":\"main\",\"endBefore\":\"#user-experiences\"}"
+      "[extraction] Extract failed: The \"end\" selector has no match in document in: {\"startBefore\":\"main\",\"endBefore\":\"#user-experiences\"}",
+      "[extraction] Extract failed: The provided selector \"[\"#help-center-faq-page-container\"]\" has no match in the web page at 'https://www.facebook.com/help/1257205004624246/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
