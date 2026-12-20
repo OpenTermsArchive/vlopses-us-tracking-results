@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-fdf41e0d-af98-4a60-80fe-8938eb148628",
+  "runId": "ota-run-994de0be-8a20-4874-ac2c-9bb7f35a88af",
   "collectionId": "vlopses-us",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-19T12:30:06.267Z",
-    "endDate": "2026-12-19T13:34:24.925Z",
+    "startDate": "2026-12-20T00:30:04.538Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "2204b4c11e7751fb78e3eeec8192ece8e2033c03",
@@ -14,22 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 180,
-    "failed": 13
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 193,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
