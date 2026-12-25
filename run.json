@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-05a98db1-37c4-478d-a1c0-ba1ebed1c7b0",
+  "runId": "ota-run-84d7527f-2ae7-4c91-bdf8-b7916d8aae85",
   "collectionId": "vlopses-us",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-24T12:30:07.196Z",
-    "endDate": "2026-12-24T13:38:10.812Z",
+    "startDate": "2026-12-25T00:30:06.641Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "f56e57d1d9fa23d701dfaa7a32c16532d729009a",
@@ -14,11 +14,11 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 180,
-    "failed": 13
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 193,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
@@ -26,5 +26,5 @@
     "recoveries": [],
     "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
