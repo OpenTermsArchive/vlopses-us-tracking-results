@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-24T13:38:10.718Z",
+    "date": "2026-12-25T01:23:31.082Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "80f4d6b2836cfe7f0d7d4a631af1c2718c0da13e"
+        "snapshotId": "1ecd8f3f7b54ed505b6637abedf5b90342177960"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -142,7 +142,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9f81af3fa026067ab257b5fb8c8627761a5eedae"
+        "snapshotId": "383b5a1a30174e9e60b16a89f2d1263f2abc2595"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -156,7 +156,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a8b00634358730dd1a925ac89ab0f26908256441"
+        "snapshotId": "f2e79fd5d07584570623438e7487d5b37609e9f6"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -172,11 +172,6 @@
         "mimeType": "text/html",
         "snapshotId": "cd0ae3a88f80e4e7cd5a7799f71524e959300f3f"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/privacy-security/?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }
