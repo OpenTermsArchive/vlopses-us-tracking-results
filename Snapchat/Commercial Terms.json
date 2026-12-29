@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-29T01:19:31.842Z",
+    "date": "2026-12-29T13:19:26.531Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -9,14 +9,14 @@
         "fetch": "https://www.snap.com/terms/snap-conversion?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "335dad647cf4d3f00d4f33dc354c828b932765f6"
+        "snapshotId": "fab1c57bce28a52b5a27f1b98a50715f55f917cb"
       },
       {
         "id": "terms-snap-audience-match",
         "fetch": "https://www.snap.com/terms/snap-audience-match?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "dc20f1721a8bbf66ee93996d453345a990d0b7be"
+        "snapshotId": "d31cacc78419ff9a5c67d058882792e2229d323d"
       },
       {
         "id": "terms-cst",
@@ -30,7 +30,7 @@
         "fetch": "https://www.snap.com/terms/catalog?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "87c0f279f6d6e60d7385309cde014ad09182542c"
+        "snapshotId": "539c88f11c0043f313714f44d0ff6fbaac7efcaa"
       },
       {
         "id": "terms-self-serve-advertising",
@@ -58,11 +58,11 @@
         "fetch": "https://www.snap.com/terms/payment?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "4d94094adb59d95ad128d7b227ae5631aaf22ce9"
+        "snapshotId": "19de0535c6b02fab685472183357739a853d3616"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion?lang=en-US'",
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/catalog?lang=en-US'",
       "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment?lang=en-US'"
     ]
   }
