@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-65bac3b6-72d2-422b-a97f-8b4ee5861025",
+  "runId": "ota-run-a35960a8-7411-42de-a341-1ddd222acc21",
   "collectionId": "vlopses-us",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-29T12:30:05.509Z",
-    "endDate": "2026-12-29T13:35:24.668Z",
+    "startDate": "2026-12-30T00:30:05.388Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "f56e57d1d9fa23d701dfaa7a32c16532d729009a",
@@ -14,27 +14,17 @@
     "terms": 199
   },
   "tracked": {
-    "ok": 180,
-    "failed": 13
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 193,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Privacy Policy"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      }
-    ]
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
