@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2027-01-01T01:18:41.179Z",
+    "date": "2027-01-01T13:18:37.675Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -51,7 +51,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4773a6c69dce1207c900351fa84cf421bcc9177a"
+        "snapshotId": "2dfdd17f2eeab59957676814fdf4bc1cf849ca5f"
       },
       {
         "id": "privacy-privacy-by-product",
@@ -64,7 +64,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8e10762bdd814d865b6ece5eb67c279bd8393217"
+        "snapshotId": "d29b8a6e74c54b4c65bfe6206862707ed165c4dd"
       },
       {
         "id": "privacy-your-information",
@@ -84,32 +84,29 @@
         "fetch": "https://www.snap.com/terms/ldu?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "5285c1f4e785098752a521b5bdcf4b149c8f2ec2"
+        "snapshotId": "c9223cc468b0085d3eb88fccb6224e97a9b94ea3"
       },
       {
         "id": "terms-us-privacy",
         "fetch": "https://www.snap.com/terms/us-privacy?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "33b3c21e0259493078a8f62eb488eeace5f689f4"
+        "snapshotId": "2d8b7dee7174bdd9b726fc3aad56d1055f3d3b30"
       },
       {
         "id": "terms-personal-data",
         "fetch": "https://www.snap.com/terms/personal-data?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "fab760aa9fca3e82993cda2f99c803439fa33c4e"
+        "snapshotId": "869597989b831605db1ee81371800661e53bf52e"
       },
       {
         "id": "terms-standard-contractual-clauses",
         "fetch": "https://www.snap.com/terms/standard-contractual-clauses?lang=en-US",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "0f37da17afe6d73671ca7936ae99ce391a3de146"
+        "snapshotId": "40f85bd186af16b8ea2e5438a30c7df6ef69359a"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/ldu?lang=en-US'"
     ]
   }
 }
